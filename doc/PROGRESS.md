@@ -40,3 +40,23 @@ XAML layouts and interface development.
 
 ### Next lesson
 C# basics and event-driven programming.
+
+## Day 3 — C# and Event Handling
+
+### Learned
+- XAML and C# interaction
+- x:Name
+- Event handlers
+- Application state
+- Boolean fields
+- Arrays and cyclic navigation
+- Dynamic UI updates
+
+### Implemented
+- Play/Pause simulation
+- Previous and next track navigation
+- Dynamic status colors
+- Mock playlist
+
+### Next lesson
+C# classes, properties and application states.

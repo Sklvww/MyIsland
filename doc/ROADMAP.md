@@ -3,7 +3,7 @@
 ## Module 1 — Application Foundation
 - [x] Project initialization
 - [x] XAML and layout
-- [ ] C# and event handling
+- [x] C# and event handling
 - [ ] Application states
 - [ ] Clock widget
 
