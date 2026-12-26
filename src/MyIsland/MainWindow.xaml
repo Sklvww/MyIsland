@@ -29,10 +29,20 @@
         Margin="0,10,0,0"
         Grid.Row="1" Grid.Column="0" Grid.ColumnSpan="2"> 
             <StackPanel Orientation="Vertical"  VerticalAlignment="Center">
-                <TextBlock Text="Media Player"  HorizontalAlignment="Left"  
-                    FontSize="24" Foreground="White" Margin="0,0,0,4"/> 
 
-                <TextBlock Text="Nothing playing" HorizontalAlignment="Left" Foreground="#B0B0B0" FontSize="18" Margin="0,4,0,4"/>
+                <TextBlock x:Name="TrackTitleText"
+                    Text="Media Player"  
+                    HorizontalAlignment="Left"  
+                    FontSize="24" 
+                    Foreground="White" 
+                    Margin="0,0,0,4"/> 
+
+                <TextBlock x:Name="MediaStatusText"
+                    Text="Nothing playing" 
+                    HorizontalAlignment="Left" 
+                    Foreground="#B0B0B0" 
+                    FontSize="18" 
+                    Margin="0,4,0,4"/>
 
                 <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
 
@@ -41,15 +51,17 @@
                             Width="65"
                             Height="30"
                             Background="#ffffff"
-                            Foreground="#000000"/>
+                            Foreground="#000000"
+                            Click="PrevButton_Click"/>
 
-
-                        <Button Content="Play"
+                        <Button x:Name="PlayButton"
+                            Content="Play"
                             Margin="4"
                             Width="65"
                             Height="30"
                             Background="#ffffff"
-                            Foreground="#000000"/>
+                            Foreground="#000000"
+                            Click="PlayButton_Click"/>
 
 
                     <Button Content="Next"
@@ -57,7 +69,8 @@
                         Width="65"
                         Height="30"
                         Background="#ffffff"
-                        Foreground="#000000"/>
+                        Foreground="#000000"
+                        Click="NextButton_Click"/>
                 </StackPanel>
             </StackPanel>
         </Border>
